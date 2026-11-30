@@ -1,3 +1,2 @@
-<p align="center">
-  <img src="yayaAscii.gif" width="800">
-</p>
+![yaya](./yayaAscii.gif)
+<span style="font-size:2px;">Ya Ya - Official Music Video Yeat</span>
